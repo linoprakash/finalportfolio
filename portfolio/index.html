@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.min.css">
+    
+</head>
+<body>
+<header>
+    <h1>Lino Prakash</h1>
+    <p>Computer Science & Artificial Intelligence Student</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+       <a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+        <li><a href="todo.html">To-Do App</a></li>
+        <li>
+    <a href="weather.html">
+        Weather Dashboard
+    </a>
+</li>
+    </ul>
+</nav>
+<button id="themeBtn">🌙 Dark Mode</button>
+<main>
+
+<section>
+    <h2>Welcome</h2>
+    <p>Hello! Welcome to my portfolio website.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <article>
+        <h3>Programming</h3>
+        <p>Python, Java, C</p>
+    </article>
+
+    <article>
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+    </article>
+
+</section>
+
+</main>
+<footer>
+    <p>&copy; 2026 Lino Prakash</p>
+</footer>
+<script>
+document.getElementById("themeBtn")
+.addEventListener("click", function () {
+    document.body.classList.toggle("dark");
+});
+</script>
+</body>
+</html>
